@@ -2,17 +2,17 @@ In the gear Icon you can open the Admin tools, to set up a funding round:
 <img width="1182" alt="image" src="https://github.com/user-attachments/assets/1320260c-67c0-46e5-8eea-a1183881951e" />
 
 **Manage reviewers**
-* Will allow you to Create / edit / remove reviewers from a list or a group
-
+* Will allow you to create / edit / remove reviewers from a list or a group
 <img width="1182" alt="image" src="https://github.com/user-attachments/assets/3cbd52b0-4036-4c0c-a654-cc2dadf48ff2" />
 <img width="1182" alt="image" src="https://github.com/user-attachments/assets/ca510ef8-c796-4e31-afca-6d8fdaacf1a3" />
 
 **Manage discussion topics**
-+ Will allow you create / edit / remove Topics from a list or a group
++ Will allow you to create/edit/remove Topics from a list or a group
 <img width="1182" alt="image" src="https://github.com/user-attachments/assets/4157200b-e175-47fb-8ff4-6165ee081855" />
 <img width="1182" alt="image" src="https://github.com/user-attachments/assets/07f9a1fb-3c44-4793-99a2-81d597d2edfd" />
 
 **Manage Funding Rounds**
+
 <img width="1182" alt="image" src="https://github.com/user-attachments/assets/1680eed2-f11e-4499-a7f7-0981120624d8" />
 <img width="1182" alt="image" src="https://github.com/user-attachments/assets/3d2b0e3b-4e10-4aac-923a-edbe1ec7d44c" />
 
